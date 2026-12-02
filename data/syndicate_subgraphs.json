@@ -1,0 +1,3841 @@
+{
+  "kpis": {
+    "total_accounts": 329,
+    "critical_risk_accounts": 6,
+    "high_risk_accounts": 0,
+    "medium_risk_accounts": 0,
+    "low_risk_accounts": 323,
+    "isolated_laundering_rings": 20,
+    "model_metrics": {
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "precision": 0.3333,
+      "recall": 1.0,
+      "f1_score": 0.5,
+      "n_estimators": 120,
+      "cv_roc_auc_mean": 1.0,
+      "cv_pr_auc_mean": 1.0
+    }
+  },
+  "overview_subgraph": {
+    "nodes": [
+      {
+        "data": {
+          "id": "ACC_0111",
+          "label": "ACC_0111",
+          "node_type": "Account",
+          "fraud_probability": 0.0049,
+          "risk_tier": "LOW",
+          "community_size": 4,
+          "cycle_count": 0,
+          "net_risk_index": 0.0,
+          "shared_devices": 2,
+          "shared_ips": 5
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0304",
+          "label": "ACC_0304",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 29,
+          "cycle_count": 0,
+          "net_risk_index": -0.0613,
+          "shared_devices": 1,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0465",
+          "label": "ACC_0465",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 19,
+          "cycle_count": 0,
+          "net_risk_index": -0.0365,
+          "shared_devices": 3,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0129",
+          "label": "ACC_0129",
+          "node_type": "Account",
+          "fraud_probability": 0.0055,
+          "risk_tier": "LOW",
+          "community_size": 19,
+          "cycle_count": 0,
+          "net_risk_index": 0.0,
+          "shared_devices": 2,
+          "shared_ips": 2
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0076",
+          "label": "ACC_0076",
+          "node_type": "Account",
+          "fraud_probability": 0.0049,
+          "risk_tier": "LOW",
+          "community_size": 12,
+          "cycle_count": 0,
+          "net_risk_index": -0.1638,
+          "shared_devices": 1,
+          "shared_ips": 5
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0029",
+          "label": "ACC_0029",
+          "node_type": "Account",
+          "fraud_probability": 0.0049,
+          "risk_tier": "LOW",
+          "community_size": 27,
+          "cycle_count": 0,
+          "net_risk_index": -0.2845,
+          "shared_devices": 2,
+          "shared_ips": 2
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0053",
+          "label": "ACC_0053",
+          "node_type": "Account",
+          "fraud_probability": 0.0049,
+          "risk_tier": "LOW",
+          "community_size": 20,
+          "cycle_count": 0,
+          "net_risk_index": -0.0463,
+          "shared_devices": 2,
+          "shared_ips": 3
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0292",
+          "label": "ACC_0292",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 43,
+          "cycle_count": 0,
+          "net_risk_index": -0.2046,
+          "shared_devices": 1,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0153",
+          "label": "ACC_0153",
+          "node_type": "Account",
+          "fraud_probability": 0.0062,
+          "risk_tier": "LOW",
+          "community_size": 19,
+          "cycle_count": 0,
+          "net_risk_index": -0.0012,
+          "shared_devices": 44,
+          "shared_ips": 62
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0002",
+          "label": "ACC_0002",
+          "node_type": "Account",
+          "fraud_probability": 0.9935,
+          "risk_tier": "CRITICAL",
+          "community_size": 19,
+          "cycle_count": 1,
+          "net_risk_index": 0.6465,
+          "shared_devices": 3,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0566",
+          "label": "ACC_0566",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 1,
+          "cycle_count": 0,
+          "net_risk_index": 0.0,
+          "shared_devices": 2,
+          "shared_ips": 2
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0487",
+          "label": "ACC_0487",
+          "node_type": "Account",
+          "fraud_probability": 0.0049,
+          "risk_tier": "LOW",
+          "community_size": 20,
+          "cycle_count": 0,
+          "net_risk_index": 0.0,
+          "shared_devices": 2,
+          "shared_ips": 3
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0506",
+          "label": "ACC_0506",
+          "node_type": "Account",
+          "fraud_probability": 0.0052,
+          "risk_tier": "LOW",
+          "community_size": 19,
+          "cycle_count": 0,
+          "net_risk_index": -0.0014,
+          "shared_devices": 5,
+          "shared_ips": 2
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0001",
+          "label": "ACC_0001",
+          "node_type": "Account",
+          "fraud_probability": 0.9951,
+          "risk_tier": "CRITICAL",
+          "community_size": 19,
+          "cycle_count": 1,
+          "net_risk_index": 0.9439,
+          "shared_devices": 2,
+          "shared_ips": 2
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0379",
+          "label": "ACC_0379",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 61,
+          "cycle_count": 0,
+          "net_risk_index": -0.0343,
+          "shared_devices": 2,
+          "shared_ips": 62
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0330",
+          "label": "ACC_0330",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 43,
+          "cycle_count": 0,
+          "net_risk_index": -0.0232,
+          "shared_devices": 2,
+          "shared_ips": 6
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0453",
+          "label": "ACC_0453",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 43,
+          "cycle_count": 0,
+          "net_risk_index": -0.0162,
+          "shared_devices": 2,
+          "shared_ips": 7
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0171",
+          "label": "ACC_0171",
+          "node_type": "Account",
+          "fraud_probability": 0.0049,
+          "risk_tier": "LOW",
+          "community_size": 27,
+          "cycle_count": 0,
+          "net_risk_index": -0.1916,
+          "shared_devices": 2,
+          "shared_ips": 6
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0489",
+          "label": "ACC_0489",
+          "node_type": "Account",
+          "fraud_probability": 0.9382,
+          "risk_tier": "CRITICAL",
+          "community_size": 27,
+          "cycle_count": 1,
+          "net_risk_index": -0.0545,
+          "shared_devices": 3,
+          "shared_ips": 1
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0541",
+          "label": "ACC_0541",
+          "node_type": "Account",
+          "fraud_probability": 0.0054,
+          "risk_tier": "LOW",
+          "community_size": 20,
+          "cycle_count": 0,
+          "net_risk_index": -0.0007,
+          "shared_devices": 6,
+          "shared_ips": 5
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0115",
+          "label": "ACC_0115",
+          "node_type": "Account",
+          "fraud_probability": 0.0049,
+          "risk_tier": "LOW",
+          "community_size": 1,
+          "cycle_count": 0,
+          "net_risk_index": 0.0,
+          "shared_devices": 2,
+          "shared_ips": 6
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0078",
+          "label": "ACC_0078",
+          "node_type": "Account",
+          "fraud_probability": 0.0049,
+          "risk_tier": "LOW",
+          "community_size": 27,
+          "cycle_count": 1,
+          "net_risk_index": -0.009,
+          "shared_devices": 44,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0004",
+          "label": "ACC_0004",
+          "node_type": "Account",
+          "fraud_probability": 0.9952,
+          "risk_tier": "CRITICAL",
+          "community_size": 19,
+          "cycle_count": 1,
+          "net_risk_index": 0.8253,
+          "shared_devices": 44,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0251",
+          "label": "ACC_0251",
+          "node_type": "Account",
+          "fraud_probability": 0.0049,
+          "risk_tier": "LOW",
+          "community_size": 4,
+          "cycle_count": 0,
+          "net_risk_index": -0.0121,
+          "shared_devices": 2,
+          "shared_ips": 5
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0020",
+          "label": "ACC_0020",
+          "node_type": "Account",
+          "fraud_probability": 0.0051,
+          "risk_tier": "LOW",
+          "community_size": 27,
+          "cycle_count": 0,
+          "net_risk_index": -0.0983,
+          "shared_devices": 1,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0138",
+          "label": "ACC_0138",
+          "node_type": "Account",
+          "fraud_probability": 0.0063,
+          "risk_tier": "LOW",
+          "community_size": 43,
+          "cycle_count": 2,
+          "net_risk_index": -0.2923,
+          "shared_devices": 3,
+          "shared_ips": 5
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0128",
+          "label": "ACC_0128",
+          "node_type": "Account",
+          "fraud_probability": 0.0053,
+          "risk_tier": "LOW",
+          "community_size": 1,
+          "cycle_count": 0,
+          "net_risk_index": 0.0,
+          "shared_devices": 4,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0272",
+          "label": "ACC_0272",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 19,
+          "cycle_count": 0,
+          "net_risk_index": -0.0088,
+          "shared_devices": 2,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0585",
+          "label": "ACC_0585",
+          "node_type": "Account",
+          "fraud_probability": 0.0063,
+          "risk_tier": "LOW",
+          "community_size": 27,
+          "cycle_count": 0,
+          "net_risk_index": 0.0077,
+          "shared_devices": 2,
+          "shared_ips": 5
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0003",
+          "label": "ACC_0003",
+          "node_type": "Account",
+          "fraud_probability": 0.9955,
+          "risk_tier": "CRITICAL",
+          "community_size": 19,
+          "cycle_count": 1,
+          "net_risk_index": 0.8048,
+          "shared_devices": 2,
+          "shared_ips": 2
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0575",
+          "label": "ACC_0575",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 27,
+          "cycle_count": 0,
+          "net_risk_index": -0.0781,
+          "shared_devices": 3,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0546",
+          "label": "ACC_0546",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 2,
+          "cycle_count": 0,
+          "net_risk_index": 0.0757,
+          "shared_devices": 2,
+          "shared_ips": 62
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0498",
+          "label": "ACC_0498",
+          "node_type": "Account",
+          "fraud_probability": 0.005,
+          "risk_tier": "LOW",
+          "community_size": 1,
+          "cycle_count": 0,
+          "net_risk_index": 0.0,
+          "shared_devices": 1,
+          "shared_ips": 2
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0307",
+          "label": "ACC_0307",
+          "node_type": "Account",
+          "fraud_probability": 0.9393,
+          "risk_tier": "CRITICAL",
+          "community_size": 27,
+          "cycle_count": 0,
+          "net_risk_index": 0.0091,
+          "shared_devices": 44,
+          "shared_ips": 4
+        }
+      },
+      {
+        "data": {
+          "id": "ACC_0261",
+          "label": "ACC_0261",
+          "node_type": "Account",
+          "fraud_probability": 0.0147,
+          "risk_tier": "LOW",
+          "community_size": 28,
+          "cycle_count": 0,
+          "net_risk_index": 0.0,
+          "shared_devices": 3,
+          "shared_ips": 3
+        }
+      },
+      {
+        "data": {
+          "id": "DEV:DEV_0001",
+          "label": "DEV_0001",
+          "node_type": "Device",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 5
+        }
+      },
+      {
+        "data": {
+          "id": "DEV:DEV_0191",
+          "label": "DEV_0191",
+          "node_type": "Device",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      },
+      {
+        "data": {
+          "id": "DEV:DEV_0070",
+          "label": "DEV_0070",
+          "node_type": "Device",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      },
+      {
+        "data": {
+          "id": "DEV:DEV_0121",
+          "label": "DEV_0121",
+          "node_type": "Device",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      },
+      {
+        "data": {
+          "id": "IP:IP_0080",
+          "label": "IP_0080",
+          "node_type": "IP",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      },
+      {
+        "data": {
+          "id": "IP:IP_0076",
+          "label": "IP_0076",
+          "node_type": "IP",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      },
+      {
+        "data": {
+          "id": "IP:IP_0081",
+          "label": "IP_0081",
+          "node_type": "IP",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      },
+      {
+        "data": {
+          "id": "IP:IP_0001",
+          "label": "IP_0001",
+          "node_type": "IP",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 5
+        }
+      },
+      {
+        "data": {
+          "id": "IP:IP_0034",
+          "label": "IP_0034",
+          "node_type": "IP",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      },
+      {
+        "data": {
+          "id": "IP:IP_0107",
+          "label": "IP_0107",
+          "node_type": "IP",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      },
+      {
+        "data": {
+          "id": "IP:IP_0078",
+          "label": "IP_0078",
+          "node_type": "IP",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      },
+      {
+        "data": {
+          "id": "IP:IP_0058",
+          "label": "IP_0058",
+          "node_type": "IP",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      },
+      {
+        "data": {
+          "id": "IP:IP_0144",
+          "label": "IP_0144",
+          "node_type": "IP",
+          "risk_tier": "INFRASTRUCTURE",
+          "linked_accounts": 2
+        }
+      }
+    ],
+    "edges": [
+      {
+        "data": {
+          "id": "TX_ACC_0001_ACC_0002",
+          "source": "ACC_0001",
+          "target": "ACC_0002",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 5,
+          "amount": 24785.0,
+          "label": "$24,785 (5x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0001_ACC_0575",
+          "source": "ACC_0001",
+          "target": "ACC_0575",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 1,
+          "amount": 154.69,
+          "label": "$155 (1x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0002_ACC_0003",
+          "source": "ACC_0002",
+          "target": "ACC_0003",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 5,
+          "amount": 24728.0,
+          "label": "$24,728 (5x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0003_ACC_0004",
+          "source": "ACC_0003",
+          "target": "ACC_0004",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 5,
+          "amount": 24699.0,
+          "label": "$24,699 (5x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0004_ACC_0001",
+          "source": "ACC_0004",
+          "target": "ACC_0001",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 5,
+          "amount": 24654.0,
+          "label": "$24,654 (5x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0078_ACC_0020",
+          "source": "ACC_0078",
+          "target": "ACC_0020",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 1,
+          "amount": 219.8,
+          "label": "$220 (1x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0153_ACC_0465",
+          "source": "ACC_0153",
+          "target": "ACC_0465",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 1,
+          "amount": 96.62,
+          "label": "$97 (1x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0261_ACC_0489",
+          "source": "ACC_0261",
+          "target": "ACC_0489",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 1,
+          "amount": 249.7,
+          "label": "$250 (1x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0307_ACC_0585",
+          "source": "ACC_0307",
+          "target": "ACC_0585",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 1,
+          "amount": 427.52,
+          "label": "$428 (1x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0465_ACC_0001",
+          "source": "ACC_0465",
+          "target": "ACC_0001",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 1,
+          "amount": 55.69,
+          "label": "$56 (1x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0489_ACC_0138",
+          "source": "ACC_0489",
+          "target": "ACC_0138",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 1,
+          "amount": 332.15,
+          "label": "$332 (1x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0489_ACC_0307",
+          "source": "ACC_0489",
+          "target": "ACC_0307",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 1,
+          "amount": 434.97,
+          "label": "$435 (1x)"
+        }
+      },
+      {
+        "data": {
+          "id": "TX_ACC_0506_ACC_0153",
+          "source": "ACC_0506",
+          "target": "ACC_0153",
+          "edge_type": "SENT_FUNDS",
+          "tx_count": 1,
+          "amount": 369.35,
+          "label": "$369 (1x)"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0153_DEV_0001",
+          "source": "ACC_0153",
+          "target": "DEV:DEV_0001",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0115_DEV_0001",
+          "source": "ACC_0115",
+          "target": "DEV:DEV_0001",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0078_DEV_0001",
+          "source": "ACC_0078",
+          "target": "DEV:DEV_0001",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0004_DEV_0001",
+          "source": "ACC_0004",
+          "target": "DEV:DEV_0001",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0307_DEV_0001",
+          "source": "ACC_0307",
+          "target": "DEV:DEV_0001",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0541_DEV_0191",
+          "source": "ACC_0541",
+          "target": "DEV:DEV_0191",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0272_DEV_0191",
+          "source": "ACC_0272",
+          "target": "DEV:DEV_0191",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0128_DEV_0070",
+          "source": "ACC_0128",
+          "target": "DEV:DEV_0070",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0272_DEV_0070",
+          "source": "ACC_0272",
+          "target": "DEV:DEV_0070",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0272_DEV_0121",
+          "source": "ACC_0272",
+          "target": "DEV:DEV_0121",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "DEVLINK_ACC_0546_DEV_0121",
+          "source": "ACC_0546",
+          "target": "DEV:DEV_0121",
+          "edge_type": "USES_DEVICE",
+          "label": "Shared Device"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0304_IP_0080",
+          "source": "ACC_0304",
+          "target": "IP:IP_0080",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0002_IP_0080",
+          "source": "ACC_0002",
+          "target": "IP:IP_0080",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0465_IP_0076",
+          "source": "ACC_0465",
+          "target": "IP:IP_0076",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0004_IP_0076",
+          "source": "ACC_0004",
+          "target": "IP:IP_0076",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0076_IP_0081",
+          "source": "ACC_0076",
+          "target": "IP:IP_0081",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0138_IP_0081",
+          "source": "ACC_0138",
+          "target": "IP:IP_0081",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0153_IP_0001",
+          "source": "ACC_0153",
+          "target": "IP:IP_0001",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0379_IP_0001",
+          "source": "ACC_0379",
+          "target": "IP:IP_0001",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0272_IP_0001",
+          "source": "ACC_0272",
+          "target": "IP:IP_0001",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0575_IP_0001",
+          "source": "ACC_0575",
+          "target": "IP:IP_0001",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0546_IP_0001",
+          "source": "ACC_0546",
+          "target": "IP:IP_0001",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0379_IP_0034",
+          "source": "ACC_0379",
+          "target": "IP:IP_0034",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0020_IP_0034",
+          "source": "ACC_0020",
+          "target": "IP:IP_0034",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0541_IP_0107",
+          "source": "ACC_0541",
+          "target": "IP:IP_0107",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0115_IP_0107",
+          "source": "ACC_0115",
+          "target": "IP:IP_0107",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0115_IP_0078",
+          "source": "ACC_0115",
+          "target": "IP:IP_0078",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0498_IP_0078",
+          "source": "ACC_0498",
+          "target": "IP:IP_0078",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0004_IP_0058",
+          "source": "ACC_0004",
+          "target": "IP:IP_0058",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0251_IP_0058",
+          "source": "ACC_0251",
+          "target": "IP:IP_0058",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0251_IP_0144",
+          "source": "ACC_0251",
+          "target": "IP:IP_0144",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      },
+      {
+        "data": {
+          "id": "IPLINK_ACC_0585_IP_0144",
+          "source": "ACC_0585",
+          "target": "IP:IP_0144",
+          "edge_type": "USES_IP",
+          "label": "Shared IP"
+        }
+      }
+    ]
+  },
+  "syndicate_rings": [
+    {
+      "ring_id": "RING-006",
+      "hop_length": 4,
+      "total_volume": 98866.0,
+      "avg_fraud_probability": 0.9949,
+      "accounts": [
+        "ACC_0001",
+        "ACC_0002",
+        "ACC_0003",
+        "ACC_0004"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0001",
+              "label": "ACC_0001",
+              "node_type": "Account",
+              "fraud_probability": 0.9951,
+              "risk_tier": "CRITICAL",
+              "community_size": 19,
+              "cycle_count": 1,
+              "net_risk_index": 0.9439,
+              "shared_devices": 2,
+              "shared_ips": 2
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0003",
+              "label": "ACC_0003",
+              "node_type": "Account",
+              "fraud_probability": 0.9955,
+              "risk_tier": "CRITICAL",
+              "community_size": 19,
+              "cycle_count": 1,
+              "net_risk_index": 0.8048,
+              "shared_devices": 2,
+              "shared_ips": 2
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0004",
+              "label": "ACC_0004",
+              "node_type": "Account",
+              "fraud_probability": 0.9952,
+              "risk_tier": "CRITICAL",
+              "community_size": 19,
+              "cycle_count": 1,
+              "net_risk_index": 0.8253,
+              "shared_devices": 44,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0002",
+              "label": "ACC_0002",
+              "node_type": "Account",
+              "fraud_probability": 0.9935,
+              "risk_tier": "CRITICAL",
+              "community_size": 19,
+              "cycle_count": 1,
+              "net_risk_index": 0.6465,
+              "shared_devices": 3,
+              "shared_ips": 4
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0001_ACC_0002",
+              "source": "ACC_0001",
+              "target": "ACC_0002",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 5,
+              "amount": 24785.0,
+              "label": "$24,785 (5x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0002_ACC_0003",
+              "source": "ACC_0002",
+              "target": "ACC_0003",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 5,
+              "amount": 24728.0,
+              "label": "$24,728 (5x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0003_ACC_0004",
+              "source": "ACC_0003",
+              "target": "ACC_0004",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 5,
+              "amount": 24699.0,
+              "label": "$24,699 (5x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0004_ACC_0001",
+              "source": "ACC_0004",
+              "target": "ACC_0001",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 5,
+              "amount": 24654.0,
+              "label": "$24,654 (5x)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-013",
+      "hop_length": 6,
+      "total_volume": 2490.07,
+      "avg_fraud_probability": 0.0042,
+      "accounts": [
+        "ACC_0031",
+        "ACC_0570",
+        "ACC_0564",
+        "ACC_0388",
+        "ACC_0360",
+        "ACC_0225"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0388",
+              "label": "ACC_0388",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 1,
+              "net_risk_index": -0.2168,
+              "shared_devices": 3,
+              "shared_ips": 3
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0225",
+              "label": "ACC_0225",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 3,
+              "net_risk_index": -0.1811,
+              "shared_devices": 44,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0360",
+              "label": "ACC_0360",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 2,
+              "net_risk_index": -0.2783,
+              "shared_devices": 4,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0031",
+              "label": "ACC_0031",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 2,
+              "net_risk_index": -0.0769,
+              "shared_devices": 4,
+              "shared_ips": 3
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0570",
+              "label": "ACC_0570",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 1,
+              "net_risk_index": -0.0883,
+              "shared_devices": 44,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0564",
+              "label": "ACC_0564",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 2,
+              "net_risk_index": -0.2462,
+              "shared_devices": 6,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "DEV:DEV_0001",
+              "label": "DEV_0001",
+              "node_type": "Device",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          },
+          {
+            "data": {
+              "id": "IP:IP_0001",
+              "label": "IP_0001",
+              "node_type": "IP",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 3
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0031_ACC_0570",
+              "source": "ACC_0031",
+              "target": "ACC_0570",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 389.13,
+              "label": "$389 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0225_ACC_0031",
+              "source": "ACC_0225",
+              "target": "ACC_0031",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 828.68,
+              "label": "$829 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0360_ACC_0225",
+              "source": "ACC_0360",
+              "target": "ACC_0225",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 398.52,
+              "label": "$399 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0388_ACC_0360",
+              "source": "ACC_0388",
+              "target": "ACC_0360",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 471.48,
+              "label": "$471 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0564_ACC_0388",
+              "source": "ACC_0564",
+              "target": "ACC_0388",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 192.89,
+              "label": "$193 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0570_ACC_0564",
+              "source": "ACC_0570",
+              "target": "ACC_0564",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 209.37,
+              "label": "$209 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0225_DEV_0001",
+              "source": "ACC_0225",
+              "target": "DEV:DEV_0001",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0570_DEV_0001",
+              "source": "ACC_0570",
+              "target": "DEV:DEV_0001",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0225_IP_0001",
+              "source": "ACC_0225",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0360_IP_0001",
+              "source": "ACC_0360",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0570_IP_0001",
+              "source": "ACC_0570",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-004",
+      "hop_length": 5,
+      "total_volume": 2224.99,
+      "avg_fraud_probability": 0.0042,
+      "accounts": [
+        "ACC_0332",
+        "ACC_0591",
+        "ACC_0391",
+        "ACC_0359",
+        "ACC_0564"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0391",
+              "label": "ACC_0391",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 3,
+              "net_risk_index": -0.3453,
+              "shared_devices": 4,
+              "shared_ips": 5
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0359",
+              "label": "ACC_0359",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 1,
+              "net_risk_index": -0.06,
+              "shared_devices": 3,
+              "shared_ips": 5
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0332",
+              "label": "ACC_0332",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 3,
+              "net_risk_index": -0.4898,
+              "shared_devices": 4,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0591",
+              "label": "ACC_0591",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 4,
+              "net_risk_index": -0.4328,
+              "shared_devices": 3,
+              "shared_ips": 2
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0564",
+              "label": "ACC_0564",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 2,
+              "net_risk_index": -0.2462,
+              "shared_devices": 6,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "DEV:DEV_0049",
+              "label": "DEV_0049",
+              "node_type": "Device",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0332_ACC_0591",
+              "source": "ACC_0332",
+              "target": "ACC_0591",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 326.57,
+              "label": "$327 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0359_ACC_0564",
+              "source": "ACC_0359",
+              "target": "ACC_0564",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 163.79,
+              "label": "$164 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0391_ACC_0359",
+              "source": "ACC_0391",
+              "target": "ACC_0359",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 1330.01,
+              "label": "$1,330 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0564_ACC_0332",
+              "source": "ACC_0564",
+              "target": "ACC_0332",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 251.63,
+              "label": "$252 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0591_ACC_0391",
+              "source": "ACC_0591",
+              "target": "ACC_0391",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 152.99,
+              "label": "$153 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0391_DEV_0049",
+              "source": "ACC_0391",
+              "target": "DEV:DEV_0049",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0332_DEV_0049",
+              "source": "ACC_0332",
+              "target": "DEV:DEV_0049",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-010",
+      "hop_length": 6,
+      "total_volume": 2017.59,
+      "avg_fraud_probability": 0.0043,
+      "accounts": [
+        "ACC_0056",
+        "ACC_0247",
+        "ACC_0340",
+        "ACC_0215",
+        "ACC_0216",
+        "ACC_0354"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0216",
+              "label": "ACC_0216",
+              "node_type": "Account",
+              "fraud_probability": 0.0044,
+              "risk_tier": "LOW",
+              "community_size": 24,
+              "cycle_count": 1,
+              "net_risk_index": -0.2767,
+              "shared_devices": 2,
+              "shared_ips": 6
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0056",
+              "label": "ACC_0056",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 29,
+              "cycle_count": 3,
+              "net_risk_index": -0.2103,
+              "shared_devices": 4,
+              "shared_ips": 1
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0354",
+              "label": "ACC_0354",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 1,
+              "net_risk_index": -0.1201,
+              "shared_devices": 5,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0215",
+              "label": "ACC_0215",
+              "node_type": "Account",
+              "fraud_probability": 0.0043,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 1,
+              "net_risk_index": -0.1013,
+              "shared_devices": 3,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0247",
+              "label": "ACC_0247",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 29,
+              "cycle_count": 1,
+              "net_risk_index": -0.0447,
+              "shared_devices": 5,
+              "shared_ips": 7
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0340",
+              "label": "ACC_0340",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 2,
+              "net_risk_index": -0.2114,
+              "shared_devices": 44,
+              "shared_ips": 6
+            }
+          },
+          {
+            "data": {
+              "id": "DEV:DEV_0001",
+              "label": "DEV_0001",
+              "node_type": "Device",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          },
+          {
+            "data": {
+              "id": "IP:IP_0041",
+              "label": "IP_0041",
+              "node_type": "IP",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0056_ACC_0247",
+              "source": "ACC_0056",
+              "target": "ACC_0247",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 333.74,
+              "label": "$334 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0215_ACC_0216",
+              "source": "ACC_0215",
+              "target": "ACC_0216",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 505.15,
+              "label": "$505 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0216_ACC_0354",
+              "source": "ACC_0216",
+              "target": "ACC_0354",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 378.41,
+              "label": "$378 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0247_ACC_0340",
+              "source": "ACC_0247",
+              "target": "ACC_0340",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 43.29,
+              "label": "$43 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0340_ACC_0215",
+              "source": "ACC_0340",
+              "target": "ACC_0215",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 203.68,
+              "label": "$204 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0354_ACC_0056",
+              "source": "ACC_0354",
+              "target": "ACC_0056",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 553.32,
+              "label": "$553 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0216_DEV_0001",
+              "source": "ACC_0216",
+              "target": "DEV:DEV_0001",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0340_DEV_0001",
+              "source": "ACC_0340",
+              "target": "DEV:DEV_0001",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0216_IP_0041",
+              "source": "ACC_0216",
+              "target": "IP:IP_0041",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0340_IP_0041",
+              "source": "ACC_0340",
+              "target": "IP:IP_0041",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-008",
+      "hop_length": 6,
+      "total_volume": 1889.3,
+      "avg_fraud_probability": 0.0042,
+      "accounts": [
+        "ACC_0031",
+        "ACC_0068",
+        "ACC_0320",
+        "ACC_0342",
+        "ACC_0360",
+        "ACC_0225"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0225",
+              "label": "ACC_0225",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 3,
+              "net_risk_index": -0.1811,
+              "shared_devices": 44,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0320",
+              "label": "ACC_0320",
+              "node_type": "Account",
+              "fraud_probability": 0.0043,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 1,
+              "net_risk_index": -0.252,
+              "shared_devices": 44,
+              "shared_ips": 2
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0360",
+              "label": "ACC_0360",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 2,
+              "net_risk_index": -0.2783,
+              "shared_devices": 4,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0031",
+              "label": "ACC_0031",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 2,
+              "net_risk_index": -0.0769,
+              "shared_devices": 4,
+              "shared_ips": 3
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0342",
+              "label": "ACC_0342",
+              "node_type": "Account",
+              "fraud_probability": 0.0043,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 1,
+              "net_risk_index": -0.0714,
+              "shared_devices": 5,
+              "shared_ips": 5
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0068",
+              "label": "ACC_0068",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 1,
+              "net_risk_index": -0.0327,
+              "shared_devices": 3,
+              "shared_ips": 5
+            }
+          },
+          {
+            "data": {
+              "id": "DEV:DEV_0001",
+              "label": "DEV_0001",
+              "node_type": "Device",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          },
+          {
+            "data": {
+              "id": "IP:IP_0001",
+              "label": "IP_0001",
+              "node_type": "IP",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0031_ACC_0068",
+              "source": "ACC_0031",
+              "target": "ACC_0068",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 28.7,
+              "label": "$29 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0068_ACC_0320",
+              "source": "ACC_0068",
+              "target": "ACC_0320",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 250.75,
+              "label": "$251 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0225_ACC_0031",
+              "source": "ACC_0225",
+              "target": "ACC_0031",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 828.68,
+              "label": "$829 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0320_ACC_0342",
+              "source": "ACC_0320",
+              "target": "ACC_0342",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 279.23,
+              "label": "$279 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0342_ACC_0360",
+              "source": "ACC_0342",
+              "target": "ACC_0360",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 103.42,
+              "label": "$103 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0360_ACC_0225",
+              "source": "ACC_0360",
+              "target": "ACC_0225",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 398.52,
+              "label": "$399 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0225_DEV_0001",
+              "source": "ACC_0225",
+              "target": "DEV:DEV_0001",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0320_DEV_0001",
+              "source": "ACC_0320",
+              "target": "DEV:DEV_0001",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0225_IP_0001",
+              "source": "ACC_0225",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0360_IP_0001",
+              "source": "ACC_0360",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-011",
+      "hop_length": 4,
+      "total_volume": 1649.82,
+      "avg_fraud_probability": 0.2383,
+      "accounts": [
+        "ACC_0138",
+        "ACC_0341",
+        "ACC_0182",
+        "ACC_0489"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0489",
+              "label": "ACC_0489",
+              "node_type": "Account",
+              "fraud_probability": 0.9382,
+              "risk_tier": "CRITICAL",
+              "community_size": 27,
+              "cycle_count": 1,
+              "net_risk_index": -0.0545,
+              "shared_devices": 3,
+              "shared_ips": 1
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0138",
+              "label": "ACC_0138",
+              "node_type": "Account",
+              "fraud_probability": 0.0063,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 2,
+              "net_risk_index": -0.2923,
+              "shared_devices": 3,
+              "shared_ips": 5
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0341",
+              "label": "ACC_0341",
+              "node_type": "Account",
+              "fraud_probability": 0.0044,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 1,
+              "net_risk_index": -0.2219,
+              "shared_devices": 1,
+              "shared_ips": 6
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0182",
+              "label": "ACC_0182",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 1,
+              "net_risk_index": -0.2564,
+              "shared_devices": 44,
+              "shared_ips": 1
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0138_ACC_0341",
+              "source": "ACC_0138",
+              "target": "ACC_0341",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 81.81,
+              "label": "$82 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0182_ACC_0489",
+              "source": "ACC_0182",
+              "target": "ACC_0489",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 75.56,
+              "label": "$76 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0341_ACC_0182",
+              "source": "ACC_0341",
+              "target": "ACC_0182",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 1160.3,
+              "label": "$1,160 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0489_ACC_0138",
+              "source": "ACC_0489",
+              "target": "ACC_0138",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 332.15,
+              "label": "$332 (1x)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-002",
+      "hop_length": 6,
+      "total_volume": 1637.8,
+      "avg_fraud_probability": 0.0042,
+      "accounts": [
+        "ACC_0332",
+        "ACC_0591",
+        "ACC_0391",
+        "ACC_0447",
+        "ACC_0414",
+        "ACC_0441"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0391",
+              "label": "ACC_0391",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 3,
+              "net_risk_index": -0.3453,
+              "shared_devices": 4,
+              "shared_ips": 5
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0332",
+              "label": "ACC_0332",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 3,
+              "net_risk_index": -0.4898,
+              "shared_devices": 4,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0414",
+              "label": "ACC_0414",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 1,
+              "net_risk_index": -0.3335,
+              "shared_devices": 4,
+              "shared_ips": 5
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0447",
+              "label": "ACC_0447",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 1,
+              "net_risk_index": -0.1332,
+              "shared_devices": 5,
+              "shared_ips": 7
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0591",
+              "label": "ACC_0591",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 4,
+              "net_risk_index": -0.4328,
+              "shared_devices": 3,
+              "shared_ips": 2
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0441",
+              "label": "ACC_0441",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 2,
+              "net_risk_index": -0.4706,
+              "shared_devices": 3,
+              "shared_ips": 6
+            }
+          },
+          {
+            "data": {
+              "id": "DEV:DEV_0049",
+              "label": "DEV_0049",
+              "node_type": "Device",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0332_ACC_0591",
+              "source": "ACC_0332",
+              "target": "ACC_0591",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 326.57,
+              "label": "$327 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0391_ACC_0447",
+              "source": "ACC_0391",
+              "target": "ACC_0447",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 554.93,
+              "label": "$555 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0414_ACC_0441",
+              "source": "ACC_0414",
+              "target": "ACC_0441",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 142.69,
+              "label": "$143 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0441_ACC_0332",
+              "source": "ACC_0441",
+              "target": "ACC_0332",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 297.41,
+              "label": "$297 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0447_ACC_0414",
+              "source": "ACC_0447",
+              "target": "ACC_0414",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 163.21,
+              "label": "$163 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0591_ACC_0391",
+              "source": "ACC_0591",
+              "target": "ACC_0391",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 152.99,
+              "label": "$153 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0391_DEV_0049",
+              "source": "ACC_0391",
+              "target": "DEV:DEV_0049",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0332_DEV_0049",
+              "source": "ACC_0332",
+              "target": "DEV:DEV_0049",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-005",
+      "hop_length": 6,
+      "total_volume": 1607.91,
+      "avg_fraud_probability": 0.0043,
+      "accounts": [
+        "ACC_0094",
+        "ACC_0559",
+        "ACC_0303",
+        "ACC_0209",
+        "ACC_0160",
+        "ACC_0110"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0209",
+              "label": "ACC_0209",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 1,
+              "net_risk_index": -0.003,
+              "shared_devices": 3,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0094",
+              "label": "ACC_0094",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 1,
+              "net_risk_index": -0.134,
+              "shared_devices": 3,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0160",
+              "label": "ACC_0160",
+              "node_type": "Account",
+              "fraud_probability": 0.0044,
+              "risk_tier": "LOW",
+              "community_size": 20,
+              "cycle_count": 1,
+              "net_risk_index": -0.043,
+              "shared_devices": 2,
+              "shared_ips": 3
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0559",
+              "label": "ACC_0559",
+              "node_type": "Account",
+              "fraud_probability": 0.0044,
+              "risk_tier": "LOW",
+              "community_size": 29,
+              "cycle_count": 1,
+              "net_risk_index": -0.038,
+              "shared_devices": 1,
+              "shared_ips": 3
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0110",
+              "label": "ACC_0110",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 2,
+              "net_risk_index": -0.3613,
+              "shared_devices": 3,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0303",
+              "label": "ACC_0303",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 1,
+              "net_risk_index": -0.0107,
+              "shared_devices": 4,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "DEV:DEV_0124",
+              "label": "DEV_0124",
+              "node_type": "Device",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0094_ACC_0559",
+              "source": "ACC_0094",
+              "target": "ACC_0559",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 252.1,
+              "label": "$252 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0110_ACC_0094",
+              "source": "ACC_0110",
+              "target": "ACC_0094",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 379.87,
+              "label": "$380 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0160_ACC_0110",
+              "source": "ACC_0160",
+              "target": "ACC_0110",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 364.98,
+              "label": "$365 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0209_ACC_0160",
+              "source": "ACC_0209",
+              "target": "ACC_0160",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 212.06,
+              "label": "$212 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0303_ACC_0209",
+              "source": "ACC_0303",
+              "target": "ACC_0209",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 59.17,
+              "label": "$59 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0559_ACC_0303",
+              "source": "ACC_0559",
+              "target": "ACC_0303",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 339.73,
+              "label": "$340 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0094_DEV_0124",
+              "source": "ACC_0094",
+              "target": "DEV:DEV_0124",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0559_DEV_0124",
+              "source": "ACC_0559",
+              "target": "DEV:DEV_0124",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-009",
+      "hop_length": 6,
+      "total_volume": 1473.17,
+      "avg_fraud_probability": 0.0043,
+      "accounts": [
+        "ACC_0082",
+        "ACC_0167",
+        "ACC_0579",
+        "ACC_0250",
+        "ACC_0530",
+        "ACC_0258"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0167",
+              "label": "ACC_0167",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 1,
+              "net_risk_index": -0.0188,
+              "shared_devices": 5,
+              "shared_ips": 6
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0530",
+              "label": "ACC_0530",
+              "node_type": "Account",
+              "fraud_probability": 0.0045,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 2,
+              "net_risk_index": -0.2571,
+              "shared_devices": 2,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0579",
+              "label": "ACC_0579",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 1,
+              "net_risk_index": -0.1434,
+              "shared_devices": 3,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0250",
+              "label": "ACC_0250",
+              "node_type": "Account",
+              "fraud_probability": 0.0044,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 1,
+              "net_risk_index": -0.1218,
+              "shared_devices": 2,
+              "shared_ips": 8
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0258",
+              "label": "ACC_0258",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 12,
+              "cycle_count": 1,
+              "net_risk_index": -0.0728,
+              "shared_devices": 3,
+              "shared_ips": 3
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0082",
+              "label": "ACC_0082",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 12,
+              "cycle_count": 1,
+              "net_risk_index": -0.0664,
+              "shared_devices": 3,
+              "shared_ips": 2
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0082_ACC_0167",
+              "source": "ACC_0082",
+              "target": "ACC_0167",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 239.09,
+              "label": "$239 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0167_ACC_0579",
+              "source": "ACC_0167",
+              "target": "ACC_0579",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 207.81,
+              "label": "$208 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0250_ACC_0530",
+              "source": "ACC_0250",
+              "target": "ACC_0530",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 77.83,
+              "label": "$78 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0258_ACC_0082",
+              "source": "ACC_0258",
+              "target": "ACC_0082",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 48.43,
+              "label": "$48 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0530_ACC_0258",
+              "source": "ACC_0530",
+              "target": "ACC_0258",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 709.5,
+              "label": "$710 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0579_ACC_0250",
+              "source": "ACC_0579",
+              "target": "ACC_0250",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 190.51,
+              "label": "$191 (1x)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-007",
+      "hop_length": 3,
+      "total_volume": 1419.92,
+      "avg_fraud_probability": 0.0045,
+      "accounts": [
+        "ACC_0048",
+        "ACC_0078",
+        "ACC_0466"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0078",
+              "label": "ACC_0078",
+              "node_type": "Account",
+              "fraud_probability": 0.0049,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 1,
+              "net_risk_index": -0.009,
+              "shared_devices": 44,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0048",
+              "label": "ACC_0048",
+              "node_type": "Account",
+              "fraud_probability": 0.0045,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 2,
+              "net_risk_index": -0.0426,
+              "shared_devices": 1,
+              "shared_ips": 2
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0466",
+              "label": "ACC_0466",
+              "node_type": "Account",
+              "fraud_probability": 0.0043,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 2,
+              "net_risk_index": -0.0501,
+              "shared_devices": 3,
+              "shared_ips": 6
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0048_ACC_0078",
+              "source": "ACC_0048",
+              "target": "ACC_0078",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 180.89,
+              "label": "$181 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0078_ACC_0466",
+              "source": "ACC_0078",
+              "target": "ACC_0466",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 686.19,
+              "label": "$686 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0466_ACC_0048",
+              "source": "ACC_0466",
+              "target": "ACC_0048",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 552.84,
+              "label": "$553 (1x)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-019",
+      "hop_length": 6,
+      "total_volume": 1380.24,
+      "avg_fraud_probability": 0.0043,
+      "accounts": [
+        "ACC_0048",
+        "ACC_0485",
+        "ACC_0373",
+        "ACC_0056",
+        "ACC_0184",
+        "ACC_0466"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0373",
+              "label": "ACC_0373",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 2,
+              "net_risk_index": -0.0434,
+              "shared_devices": 3,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0048",
+              "label": "ACC_0048",
+              "node_type": "Account",
+              "fraud_probability": 0.0045,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 2,
+              "net_risk_index": -0.0426,
+              "shared_devices": 1,
+              "shared_ips": 2
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0056",
+              "label": "ACC_0056",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 29,
+              "cycle_count": 3,
+              "net_risk_index": -0.2103,
+              "shared_devices": 4,
+              "shared_ips": 1
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0466",
+              "label": "ACC_0466",
+              "node_type": "Account",
+              "fraud_probability": 0.0043,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 2,
+              "net_risk_index": -0.0501,
+              "shared_devices": 3,
+              "shared_ips": 6
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0184",
+              "label": "ACC_0184",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 29,
+              "cycle_count": 2,
+              "net_risk_index": -0.2721,
+              "shared_devices": 3,
+              "shared_ips": 7
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0485",
+              "label": "ACC_0485",
+              "node_type": "Account",
+              "fraud_probability": 0.0044,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 2,
+              "net_risk_index": -0.2045,
+              "shared_devices": 2,
+              "shared_ips": 62
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0048_ACC_0485",
+              "source": "ACC_0048",
+              "target": "ACC_0485",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 230.34,
+              "label": "$230 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0056_ACC_0184",
+              "source": "ACC_0056",
+              "target": "ACC_0184",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 58.21,
+              "label": "$58 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0184_ACC_0466",
+              "source": "ACC_0184",
+              "target": "ACC_0466",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 406.74,
+              "label": "$407 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0373_ACC_0056",
+              "source": "ACC_0373",
+              "target": "ACC_0056",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 73.6,
+              "label": "$74 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0466_ACC_0048",
+              "source": "ACC_0466",
+              "target": "ACC_0048",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 552.84,
+              "label": "$553 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0485_ACC_0373",
+              "source": "ACC_0485",
+              "target": "ACC_0373",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 58.51,
+              "label": "$59 (1x)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-017",
+      "hop_length": 6,
+      "total_volume": 1283.48,
+      "avg_fraud_probability": 0.0042,
+      "accounts": [
+        "ACC_0012",
+        "ACC_0075",
+        "ACC_0073",
+        "ACC_0485",
+        "ACC_0373",
+        "ACC_0056"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0373",
+              "label": "ACC_0373",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 2,
+              "net_risk_index": -0.0434,
+              "shared_devices": 3,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0056",
+              "label": "ACC_0056",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 29,
+              "cycle_count": 3,
+              "net_risk_index": -0.2103,
+              "shared_devices": 4,
+              "shared_ips": 1
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0073",
+              "label": "ACC_0073",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 1,
+              "net_risk_index": -0.2279,
+              "shared_devices": 3,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0012",
+              "label": "ACC_0012",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 1,
+              "net_risk_index": -0.0493,
+              "shared_devices": 3,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0485",
+              "label": "ACC_0485",
+              "node_type": "Account",
+              "fraud_probability": 0.0044,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 2,
+              "net_risk_index": -0.2045,
+              "shared_devices": 2,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0075",
+              "label": "ACC_0075",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 2,
+              "net_risk_index": -0.133,
+              "shared_devices": 3,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "IP:IP_0001",
+              "label": "IP_0001",
+              "node_type": "IP",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 3
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0012_ACC_0075",
+              "source": "ACC_0012",
+              "target": "ACC_0075",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 361.67,
+              "label": "$362 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0056_ACC_0012",
+              "source": "ACC_0056",
+              "target": "ACC_0012",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 659.47,
+              "label": "$659 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0073_ACC_0485",
+              "source": "ACC_0073",
+              "target": "ACC_0485",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 40.5,
+              "label": "$40 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0075_ACC_0073",
+              "source": "ACC_0075",
+              "target": "ACC_0073",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 89.73,
+              "label": "$90 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0373_ACC_0056",
+              "source": "ACC_0373",
+              "target": "ACC_0056",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 73.6,
+              "label": "$74 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0485_ACC_0373",
+              "source": "ACC_0485",
+              "target": "ACC_0373",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 58.51,
+              "label": "$59 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0073_IP_0001",
+              "source": "ACC_0073",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0012_IP_0001",
+              "source": "ACC_0012",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0485_IP_0001",
+              "source": "ACC_0485",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-018",
+      "hop_length": 6,
+      "total_volume": 1248.7,
+      "avg_fraud_probability": 0.0043,
+      "accounts": [
+        "ACC_0081",
+        "ACC_0406",
+        "ACC_0340",
+        "ACC_0364",
+        "ACC_0229",
+        "ACC_0530"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0530",
+              "label": "ACC_0530",
+              "node_type": "Account",
+              "fraud_probability": 0.0045,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 2,
+              "net_risk_index": -0.2571,
+              "shared_devices": 2,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0229",
+              "label": "ACC_0229",
+              "node_type": "Account",
+              "fraud_probability": 0.0043,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 1,
+              "net_risk_index": -0.1527,
+              "shared_devices": 4,
+              "shared_ips": 5
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0406",
+              "label": "ACC_0406",
+              "node_type": "Account",
+              "fraud_probability": 0.0043,
+              "risk_tier": "LOW",
+              "community_size": 24,
+              "cycle_count": 1,
+              "net_risk_index": -0.0654,
+              "shared_devices": 3,
+              "shared_ips": 9
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0364",
+              "label": "ACC_0364",
+              "node_type": "Account",
+              "fraud_probability": 0.0043,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 1,
+              "net_risk_index": -0.2649,
+              "shared_devices": 4,
+              "shared_ips": 9
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0081",
+              "label": "ACC_0081",
+              "node_type": "Account",
+              "fraud_probability": 0.0045,
+              "risk_tier": "LOW",
+              "community_size": 24,
+              "cycle_count": 1,
+              "net_risk_index": -0.2307,
+              "shared_devices": 1,
+              "shared_ips": 2
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0340",
+              "label": "ACC_0340",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 2,
+              "net_risk_index": -0.2114,
+              "shared_devices": 44,
+              "shared_ips": 6
+            }
+          },
+          {
+            "data": {
+              "id": "DEV:DEV_0001",
+              "label": "DEV_0001",
+              "node_type": "Device",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          },
+          {
+            "data": {
+              "id": "IP:IP_0130",
+              "label": "IP_0130",
+              "node_type": "IP",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          },
+          {
+            "data": {
+              "id": "IP:IP_0121",
+              "label": "IP_0121",
+              "node_type": "IP",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0081_ACC_0406",
+              "source": "ACC_0081",
+              "target": "ACC_0406",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 662.92,
+              "label": "$663 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0229_ACC_0530",
+              "source": "ACC_0229",
+              "target": "ACC_0530",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 64.47,
+              "label": "$64 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0340_ACC_0364",
+              "source": "ACC_0340",
+              "target": "ACC_0364",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 26.08,
+              "label": "$26 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0364_ACC_0229",
+              "source": "ACC_0364",
+              "target": "ACC_0229",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 92.12,
+              "label": "$92 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0406_ACC_0340",
+              "source": "ACC_0406",
+              "target": "ACC_0340",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 185.0,
+              "label": "$185 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0530_ACC_0081",
+              "source": "ACC_0530",
+              "target": "ACC_0081",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 218.11,
+              "label": "$218 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0406_DEV_0001",
+              "source": "ACC_0406",
+              "target": "DEV:DEV_0001",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0340_DEV_0001",
+              "source": "ACC_0340",
+              "target": "DEV:DEV_0001",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0229_IP_0130",
+              "source": "ACC_0229",
+              "target": "IP:IP_0130",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0406_IP_0130",
+              "source": "ACC_0406",
+              "target": "IP:IP_0130",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0406_IP_0121",
+              "source": "ACC_0406",
+              "target": "IP:IP_0121",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0364_IP_0121",
+              "source": "ACC_0364",
+              "target": "IP:IP_0121",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-015",
+      "hop_length": 5,
+      "total_volume": 1212.64,
+      "avg_fraud_probability": 0.0043,
+      "accounts": [
+        "ACC_0088",
+        "ACC_0410",
+        "ACC_0469",
+        "ACC_0124",
+        "ACC_0550"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0088",
+              "label": "ACC_0088",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 20,
+              "cycle_count": 2,
+              "net_risk_index": -0.2162,
+              "shared_devices": 44,
+              "shared_ips": 7
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0469",
+              "label": "ACC_0469",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 12,
+              "cycle_count": 1,
+              "net_risk_index": -0.169,
+              "shared_devices": 4,
+              "shared_ips": 3
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0124",
+              "label": "ACC_0124",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 43,
+              "cycle_count": 1,
+              "net_risk_index": -0.0239,
+              "shared_devices": 4,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0410",
+              "label": "ACC_0410",
+              "node_type": "Account",
+              "fraud_probability": 0.0044,
+              "risk_tier": "LOW",
+              "community_size": 20,
+              "cycle_count": 2,
+              "net_risk_index": -0.0774,
+              "shared_devices": 2,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0550",
+              "label": "ACC_0550",
+              "node_type": "Account",
+              "fraud_probability": 0.0044,
+              "risk_tier": "LOW",
+              "community_size": 20,
+              "cycle_count": 2,
+              "net_risk_index": -0.4029,
+              "shared_devices": 2,
+              "shared_ips": 3
+            }
+          },
+          {
+            "data": {
+              "id": "IP:IP_0001",
+              "label": "IP_0001",
+              "node_type": "IP",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 3
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0088_ACC_0410",
+              "source": "ACC_0088",
+              "target": "ACC_0410",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 173.09,
+              "label": "$173 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0124_ACC_0550",
+              "source": "ACC_0124",
+              "target": "ACC_0550",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 759.24,
+              "label": "$759 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0410_ACC_0469",
+              "source": "ACC_0410",
+              "target": "ACC_0469",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 60.1,
+              "label": "$60 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0469_ACC_0124",
+              "source": "ACC_0469",
+              "target": "ACC_0124",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 31.49,
+              "label": "$31 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0550_ACC_0088",
+              "source": "ACC_0550",
+              "target": "ACC_0088",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 188.72,
+              "label": "$189 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0124_IP_0001",
+              "source": "ACC_0124",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0410_IP_0001",
+              "source": "ACC_0410",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          },
+          {
+            "data": {
+              "id": "IPLINK_ACC_0550_IP_0001",
+              "source": "ACC_0550",
+              "target": "IP:IP_0001",
+              "edge_type": "USES_IP",
+              "label": "Shared IP"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "ring_id": "RING-014",
+      "hop_length": 6,
+      "total_volume": 1172.19,
+      "avg_fraud_probability": 0.0042,
+      "accounts": [
+        "ACC_0294",
+        "ACC_0515",
+        "ACC_0441",
+        "ACC_0332",
+        "ACC_0591",
+        "ACC_0391"
+      ],
+      "elements": {
+        "nodes": [
+          {
+            "data": {
+              "id": "ACC_0294",
+              "label": "ACC_0294",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 1,
+              "net_risk_index": -0.1551,
+              "shared_devices": 3,
+              "shared_ips": 62
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0391",
+              "label": "ACC_0391",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 3,
+              "net_risk_index": -0.3453,
+              "shared_devices": 4,
+              "shared_ips": 5
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0332",
+              "label": "ACC_0332",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 28,
+              "cycle_count": 3,
+              "net_risk_index": -0.4898,
+              "shared_devices": 4,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0591",
+              "label": "ACC_0591",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 27,
+              "cycle_count": 4,
+              "net_risk_index": -0.4328,
+              "shared_devices": 3,
+              "shared_ips": 2
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0515",
+              "label": "ACC_0515",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 1,
+              "net_risk_index": -0.1957,
+              "shared_devices": 5,
+              "shared_ips": 4
+            }
+          },
+          {
+            "data": {
+              "id": "ACC_0441",
+              "label": "ACC_0441",
+              "node_type": "Account",
+              "fraud_probability": 0.0042,
+              "risk_tier": "LOW",
+              "community_size": 61,
+              "cycle_count": 2,
+              "net_risk_index": -0.4706,
+              "shared_devices": 3,
+              "shared_ips": 6
+            }
+          },
+          {
+            "data": {
+              "id": "DEV:DEV_0049",
+              "label": "DEV_0049",
+              "node_type": "Device",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          },
+          {
+            "data": {
+              "id": "DEV:DEV_0012",
+              "label": "DEV_0012",
+              "node_type": "Device",
+              "risk_tier": "INFRASTRUCTURE",
+              "linked_accounts": 2
+            }
+          }
+        ],
+        "edges": [
+          {
+            "data": {
+              "id": "TX_ACC_0294_ACC_0515",
+              "source": "ACC_0294",
+              "target": "ACC_0515",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 82.0,
+              "label": "$82 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0332_ACC_0591",
+              "source": "ACC_0332",
+              "target": "ACC_0591",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 326.57,
+              "label": "$327 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0391_ACC_0294",
+              "source": "ACC_0391",
+              "target": "ACC_0294",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 161.84,
+              "label": "$162 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0441_ACC_0332",
+              "source": "ACC_0441",
+              "target": "ACC_0332",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 297.41,
+              "label": "$297 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0515_ACC_0441",
+              "source": "ACC_0515",
+              "target": "ACC_0441",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 151.38,
+              "label": "$151 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "TX_ACC_0591_ACC_0391",
+              "source": "ACC_0591",
+              "target": "ACC_0391",
+              "edge_type": "SENT_FUNDS",
+              "tx_count": 1,
+              "amount": 152.99,
+              "label": "$153 (1x)"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0391_DEV_0049",
+              "source": "ACC_0391",
+              "target": "DEV:DEV_0049",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0332_DEV_0049",
+              "source": "ACC_0332",
+              "target": "DEV:DEV_0049",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0515_DEV_0012",
+              "source": "ACC_0515",
+              "target": "DEV:DEV_0012",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          },
+          {
+            "data": {
+              "id": "DEVLINK_ACC_0441_DEV_0012",
+              "source": "ACC_0441",
+              "target": "DEV:DEV_0012",
+              "edge_type": "USES_DEVICE",
+              "label": "Shared Device"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
