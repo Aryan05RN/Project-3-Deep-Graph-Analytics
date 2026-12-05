@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AEGIS GRAPH | Syndicated Fraud Investigation Command Center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/cytoscape@3.28.1/dist/cytoscape.min.js"></script>
+</head>
+<body>
+  <!-- Top Command Bar -->
+  <header class="topbar">
+    <div class="brand-cluster">
+      <div class="brand-mark">AG</div>
+      <div>
+        <div class="brand-title">AEGIS GRAPH <span class="brand-divider">//</span> SYNDICATED FRAUD COMMAND CENTER</div>
+        <div class="brand-subtitle">Neo4j GDS Topology &bull; Node2Vec Embeddings &bull; XGBoost Real-Time Scoring</div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="model-telemetry" id="modelTelemetry">
+        <span class="status-dot"></span>
+        <span>ENGINE ONLINE</span>
+        <span class="sep">|</span>
+        <span>ROC-AUC: <strong id="hdrRocAuc">--</strong></span>
+        <span class="sep">|</span>
+        <span>PR-AUC: <strong id="hdrPrAuc">--</strong></span>
+        <span class="sep">|</span>
+        <span>THRESH: <strong id="hdrThreshold">--</strong></span>
+      </div>
+      <button id="btnResetOverview" class="btn btn-secondary" title="Return to Global High-Risk Syndicate Subgraph">
+        Syndicate Overview
+      </button>
+    </div>
+  </header>
+
+  <!-- Executive KPI Strip -->
+  <section class="kpi-strip">
+    <div class="kpi-card">
+      <div class="kpi-label">MONITORED ACCOUNTS</div>
+      <div class="kpi-value" id="kpiTotalAccounts">--</div>
+      <div class="kpi-sub">Active Neo4j Graph Entities</div>
+    </div>
+    <div class="kpi-card kpi-critical">
+      <div class="kpi-label">CRITICAL RISK NODES</div>
+      <div class="kpi-value" id="kpiCritical">--</div>
+      <div class="kpi-sub">Fraud Prob &ge; 0.85 (Immediate Action)</div>
+    </div>
+    <div class="kpi-card kpi-high">
+      <div class="kpi-label">HIGH RISK SUSPECTS</div>
+      <div class="kpi-value" id="kpiHigh">--</div>
+      <div class="kpi-sub">Fraud Prob 0.60 &ndash; 0.84</div>
+    </div>
+    <div class="kpi-card kpi-ring">
+      <div class="kpi-label">LAUNDERING RINGS</div>
+      <div class="kpi-value" id="kpiRings">--</div>
+      <div class="kpi-sub">Tarjan SCC Closed-Loop Cycles</div>
+    </div>
+    <div class="kpi-card kpi-model">
+      <div class="kpi-label">MODEL F1 / PR-AUC</div>
+      <div class="kpi-value" id="kpiModelScore">--</div>
+      <div class="kpi-sub">Calibrated Graph XGBoost</div>
+    </div>
+  </section>
+
+  <!-- Three-Pane Forensic Workspace -->
+  <main class="workspace">
+    <!-- Left Rail: Triage Queue & Syndicate Rings -->
+    <aside class="panel left-rail">
+      <div class="panel-tabs">
+        <button class="tab-btn active" data-left-tab="triage">Suspect Queue</button>
+        <button class="tab-btn" data-left-tab="rings">Laundering Rings</button>
+      </div>
+
+      <!-- Suspect Queue View -->
+      <div id="leftTabTriage" class="tab-content active">
+        <div class="filter-box">
+          <input type="text" id="accountSearchInput" class="search-input" placeholder="Search Account ID (e.g., ACC_104)..." />
+          <div class="tier-pills" id="tierPills">
+            <button class="pill active" data-tier="ALL">ALL</button>
+            <button class="pill pill-critical" data-tier="CRITICAL">CRITICAL</button>
+            <button class="pill pill-high" data-tier="HIGH">HIGH</button>
+            <button class="pill pill-medium" data-tier="MEDIUM">MEDIUM</button>
+            <button class="pill pill-low" data-tier="LOW">LOW</button>
+          </div>
+        </div>
+        <div class="list-meta">
+          <span id="queueCountLabel">Loading suspects...</span>
+          <span>Sorted by Risk</span>
+        </div>
+        <div id="suspectList" class="scroll-list"></div>
+      </div>
+
+      <!-- Circular Laundering Rings View -->
+      <div id="leftTabRings" class="tab-content">
+        <div class="list-meta">
+          <span id="ringCountLabel">Isolated SCC Loops</span>
+          <span>Click to Inspect</span>
+        </div>
+        <div id="ringList" class="scroll-list"></div>
+      </div>
+    </aside>
+
+    <!-- Center Canvas: Interactive Cytoscape Topology -->
+    <section class="panel graph-panel">
+      <div class="graph-toolbar">
+        <div class="graph-context">
+          <span class="context-badge" id="graphModeBadge">SYNDICATE OVERVIEW</span>
+          <span class="context-title" id="graphContextTitle">High-Risk Multi-Partite Network &amp; Shared Infrastructure</span>
+        </div>
+
+        <div class="graph-actions">
+          <select id="layoutSelector" class="select-control" title="Graph Layout Algorithm">
+            <option value="cose">Layout: Force-Directed (COSE)</option>
+            <option value="concentric">Layout: Risk Concentric</option>
+            <option value="breadthfirst">Layout: Directed Flow</option>
+            <option value="circle">Layout: Ring Circle</option>
+          </select>
+
+          <label class="toggle-control" title="Toggle Device & IP Infrastructure Nodes">
+            <input type="checkbox" id="toggleInfra" checked />
+            <span>Devices/IPs</span>
+          </label>
+
+          <label class="toggle-control" title="Toggle Edge Volume Labels">
+            <input type="checkbox" id="toggleEdgeLabels" checked />
+            <span>Edge Labels</span>
+          </label>
+
+          <button id="btnFitGraph" class="btn btn-icon" title="Fit Graph to Viewport">Fit</button>
+          <button id="btnExportPng" class="btn btn-icon" title="Export Canvas as PNG">PNG</button>
+        </div>
+      </div>
+
+      <div class="canvas-wrapper">
+        <div id="cy"></div>
+        <div id="hoverTooltip" class="graph-tooltip hidden"></div>
+      </div>
+
+      <div class="graph-legend">
+        <div class="legend-group">
+          <span class="legend-item"><i class="dot crit"></i>Critical (&ge;0.85)</span>
+          <span class="legend-item"><i class="dot high"></i>High (0.60-0.84)</span>
+          <span class="legend-item"><i class="dot med"></i>Medium (0.30-0.59)</span>
+          <span class="legend-item"><i class="dot low"></i>Low (&lt;0.30)</span>
+        </div>
+        <div class="legend-group">
+          <span class="legend-item"><i class="shape diamond"></i>Shared Device</span>
+          <span class="legend-item"><i class="shape hex"></i>Shared IP</span>
+          <span class="legend-item"><i class="line tx"></i>Fund Flow</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Rail: Forensic Dossier & Live What-If Simulator -->
+    <aside class="panel right-rail">
+      <div class="panel-tabs">
+        <button class="tab-btn active" data-right-tab="forensics">Entity Forensics</button>
+        <button class="tab-btn" data-right-tab="simulator">What-If Simulator</button>
+      </div>
+
+      <!-- Entity Forensics Tab -->
+      <div id="rightTabForensics" class="tab-content active">
+        <div id="inspectorEmpty" class="empty-state">
+          <div class="empty-icon">&#9678;</div>
+          <p>Select any <strong>Account</strong> from the Suspect Queue or click a node in the graph canvas to load its 1-hop neighborhood and XGBoost risk drivers.</p>
+        </div>
+
+        <div id="inspectorContent" class="inspector-body hidden">
+          <div class="entity-header">
+            <div>
+              <div class="entity-id" id="inspAccountId">ACC_000</div>
+              <div class="entity-sub" id="inspCommunityMeta">Louvain Cluster Size: --</div>
+            </div>
+            <span class="risk-badge" id="inspRiskBadge">CRITICAL</span>
+          </div>
+
+          <div class="score-meter-card">
+            <div class="score-meter-top">
+              <span>XGBoost Fraud Probability</span>
+              <strong id="inspProbValue">0.00%</strong>
+            </div>
+            <div class="progress-track">
+              <div id="inspProbBar" class="progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-box">
+              <span class="m-label">Total Inflow</span>
+              <span class="m-val" id="inspInflow">$0</span>
+            </div>
+            <div class="metric-box">
+              <span class="m-label">Total Outflow</span>
+              <span class="m-val" id="inspOutflow">$0</span>
+            </div>
+            <div class="metric-box">
+              <span class="m-label">Pass-Through Ratio</span>
+              <span class="m-val" id="inspPassThrough">0.00</span>
+            </div>
+            <div class="metric-box">
+              <span class="m-label">Cycle Loops</span>
+              <span class="m-val" id="inspCycles">0</span>
+            </div>
+            <div class="metric-box">
+              <span class="m-label">Shared Devices</span>
+              <span class="m-val" id="inspDevices">1</span>
+            </div>
+            <div class="metric-box">
+              <span class="m-label">Shared IPs</span>
+              <span class="m-val" id="inspIps">1</span>
+            </div>
+          </div>
+
+          <div class="section-heading">EXPLAINABLE GRAPH RISK DRIVERS</div>
+          <div id="riskDriversList" class="drivers-list"></div>
+
+          <button id="btnOpenSar" class="btn btn-primary full-width">
+            Generate Regulatory SAR Brief
+          </button>
+        </div>
+      </div>
+
+      <!-- What-If Risk Simulator Tab -->
+      <div id="rightTabSimulator" class="tab-content">
+        <div class="sim-header">
+          <div class="sim-title">Live XGBoost Stress Simulator</div>
+          <div class="sim-sub" id="simTargetLabel">Select an account to simulate behavioral perturbations</div>
+        </div>
+
+        <div class="sim-controls">
+          <div class="slider-group">
+            <div class="slider-label">
+              <span>Added Laundering Cycles</span>
+              <strong id="valAddedCycles">+0</strong>
+            </div>
+            <input type="range" id="simCycles" min="0" max="15" step="1" value="0" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-label">
+              <span>Shared Device Users</span>
+              <strong id="valSharedDevices">1</strong>
+            </div>
+            <input type="range" id="simDevices" min="1" max="15" step="1" value="1" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-label">
+              <span>Shared IP Users</span>
+              <strong id="valSharedIps">1</strong>
+            </div>
+            <input type="range" id="simIps" min="1" max="15" step="1" value="1" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-label">
+              <span>Additional Outflow Velocity ($)</span>
+              <strong id="valAddOutflow">$0</strong>
+            </div>
+            <input type="range" id="simOutflow" min="0" max="200000" step="5000" value="0" />
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-label">
+              <span>Fraud PageRank Multiplier</span>
+              <strong id="valPprMult">1.0x</strong>
+            </div>
+            <input type="range" id="simPprMult" min="1.0" max="5.0" step="0.25" value="1.0" />
+          </div>
+
+          <div class="sim-btn-row">
+            <button id="btnRunSim" class="btn btn-primary">Run Simulation</button>
+            <button id="btnResetSim" class="btn btn-secondary">Reset</button>
+          </div>
+        </div>
+
+        <div id="simResultBox" class="sim-result-card hidden">
+          <div class="sim-compare">
+            <div>
+              <div class="sim-col-label">BASELINE</div>
+              <div class="sim-score" id="simBaseScore">--</div>
+              <span class="risk-badge" id="simBaseTier">--</span>
+            </div>
+            <div class="sim-arrow">&rarr;</div>
+            <div>
+              <div class="sim-col-label">SIMULATED</div>
+              <div class="sim-score" id="simNewScore">--</div>
+              <span class="risk-badge" id="simNewTier">--</span>
+            </div>
+          </div>
+          <div class="sim-delta-bar" id="simDeltaText">Delta: +0.0%</div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Regulatory SAR Modal -->
+  <div id="sarModal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <div class="modal-title" id="sarModalTitle">SUSPICIOUS ACTIVITY REPORT (SAR) DOSSIER</div>
+          <div class="modal-sub" id="sarModalSub">Automated Graph Forensics Compliance Summary</div>
+        </div>
+        <button id="btnCloseSar" class="btn btn-icon">&times;</button>
+      </div>
+      <pre id="sarJsonContent" class="sar-pre"></pre>
+      <div class="modal-footer">
+        <button id="btnCopySar" class="btn btn-secondary">Copy Report JSON</button>
+        <button id="btnDownloadSar" class="btn btn-primary">Download SAR File</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
